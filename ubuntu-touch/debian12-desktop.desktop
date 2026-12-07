@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Debian 12 Desktop
+Comment=Установка и управление рабочим столом Debian 12
+Exec=bash launch.sh
+Icon=icon.svg
+Terminal=false
+Type=Application
+X-Ubuntu-Touch=true

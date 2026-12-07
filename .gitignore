@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.click
+*.exe
+.sudo_pass
+passwd
+.DS_Store

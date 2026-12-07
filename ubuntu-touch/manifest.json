@@ -1,0 +1,15 @@
+{
+  "name": "debian12-desktop.walex93",
+  "title": "Debian 12 Desktop",
+  "description": "Debian 12 XFCE + VNC + noVNC + Звук на ПК/телефон + Магазин 2.0",
+  "architecture": "all",
+  "version": "2.1.4",
+  "maintainer": "walex93 <walex93@localhost>",
+  "framework": "ubuntu-sdk-20.04-qml",
+  "hooks": {
+    "debian12-desktop": {
+      "apparmor": "debian12-desktop.apparmor",
+      "desktop": "debian12-desktop.desktop"
+    }
+  }
+}
