@@ -1,6 +1,8 @@
 # Debian 12 Desktop for Ubuntu Touch + Windows Client
 
 Полноценный рабочий стол **Debian 12 (XFCE)** на смартфоне с **Ubuntu Touch** и автономный клиент для **Windows** с передачей экрана, звука и управлением контейнером.
+<img width="900" height="300" alt="image" src="https://github.com/user-attachments/assets/bf4cc681-87a8-44a6-83c5-aa59f79f0d26" />
+
 
 ## Состав репозитория
 - `ubuntu-touch/` — исходники `.click`-пакета (мастер установки с нуля, панель управления, noVNC, аудио-мост, профиль оформления и Магазин 2.0).
