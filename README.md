@@ -2,7 +2,7 @@
 
 Полноценный рабочий стол **Debian 12 (XFCE)** на смартфоне с **Ubuntu Touch** и автономный клиент для **Windows** с передачей экрана, звука и управлением контейнером.
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/bf4cc681-87a8-44a6-83c5-aa59f79f0d26" />
-<img width="1364" height="764" alt="image" src="https://github.com/user-attachments/assets/b87494e0-412a-469c-ab22-93b22bd86523" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/b87494e0-412a-469c-ab22-93b22bd86523" />
 
 
 
